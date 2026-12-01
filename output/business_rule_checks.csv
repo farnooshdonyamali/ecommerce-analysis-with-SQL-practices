@@ -1,0 +1,15 @@
+table,check,flagged_rows
+orders,approved_before_purchase,0
+orders,carrier_pickup_before_approval,1359
+orders,customer_delivery_before_carrier_pickup,23
+orders,customer_delivery_before_purchase,0
+orders,estimated_date_before_purchase,0
+orders,status_delivered_but_no_delivery_date,8
+orders,delivery_date_but_status_not_delivered,6
+items,price <= 0,0
+items,freight < 0,0
+payments,payment_value <= 0 (vouchers/not_defined can be legit),9
+payments,installments < 1,2
+reviews,score outside 1-5,0
+reviews,answered before created,0
+geolocation,lat/lng outside Brazil bounding box,31

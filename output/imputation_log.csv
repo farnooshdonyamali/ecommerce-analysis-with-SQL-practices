@@ -1,0 +1,12 @@
+table,column,values_filled,method
+products,product_weight_g,2,median within category (fallback: global median); flag *_was_missing
+products,product_length_cm,2,median within category (fallback: global median); flag *_was_missing
+products,product_height_cm,2,median within category (fallback: global median); flag *_was_missing
+products,product_width_cm,2,median within category (fallback: global median); flag *_was_missing
+products,product_name_length,0,left as NULL (610 missing) - they are missing together with the category
+products,product_description_length,0,left as NULL (610 missing) - they are missing together with the category
+products,product_photos_qty,0,left as NULL (610 missing) - they are missing together with the category
+customers,geo_lat / geo_lng,279,state centroid (median of zip coordinates); flag geo_imputed
+orders,order_approved_at / delivered_*,0,NOT imputed - NULL means the event did not happen
+reviews,review_score,0,NOT imputed
+reviews,review_comment_*,0,NOT imputed - derived boolean has_comment

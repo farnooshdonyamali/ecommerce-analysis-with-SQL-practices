@@ -1,0 +1,11 @@
+theme,finding (data-driven),evidence file
+Scale,"96,478 delivered orders, 93,358 customers, gross value BRL 15,419,774",sales_kpis.csv
+Order value,AOV BRL 160 vs median BRL 105 (right-skewed); freight = 16.6% of item revenue,order_value_distribution.png
+Seasonality,"peak month Nov 2017 (BRL 1,153,364)",monthly_revenue_orders.png
+Loyalty,only 3.0% of customers bought more than once; they generate 5.6% of revenue,customer_rfm.csv / cohort_retention.png
+Retention,"average cohort retention at month 1 = 0.49%, month 6 = 0.25%",cohort_retention.png
+Category concentration,top category 'health_beauty' = 9.3% of item revenue; 17 of 74 categories make 80 %,category_pareto.png
+Geography,"top 3 states (SP, RJ, MG) = 62.5% of revenue",geo_state_analysis.png
+Satisfaction,avg score 4.09; 14.7% of reviews are 1-2 stars,review_analysis.png
+Delivery -> reviews,8.0% of orders arrive late; on-time orders score 1.73 points higher; worst bucket '15+ days late' averages 1.71,delivery_vs_reviews.png
+Marketing funnel,"842 of 8,000 leads converted (10.5%); median 14 days to close",marketing_funnel.png

@@ -1,0 +1,11 @@
+relationship,child_rows,orphan_rows,orphan_pct
+items.order_id -> orders,112650,0,0.0
+payments.order_id -> orders,103886,0,0.0
+reviews.order_id -> orders,99224,0,0.0
+orders.customer_id -> customers,99441,0,0.0
+items.product_id -> products,112650,0,0.0
+items.seller_id -> sellers,112650,0,0.0
+closed_deals.mql_id -> mql,842,0,0.0
+closed_deals.seller_id -> sellers,842,462,54.86935866983374
+customers.customer_zip_code_prefix -> geolocation (soft link),99441,278,0.27956275580494966
+sellers.seller_zip_code_prefix -> geolocation (soft link),3095,7,0.22617124394184168

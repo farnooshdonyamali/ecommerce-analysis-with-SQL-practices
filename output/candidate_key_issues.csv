@@ -1,0 +1,11 @@
+table,key,rows_in_duplicated_keys,null_key_rows,is_valid_primary_key
+orders,order_id,0,0,True
+customers,customer_id,0,0,True
+products,product_id,0,0,True
+sellers,seller_id,0,0,True
+items,order_id + order_item_id,0,0,True
+payments,order_id + payment_sequential,0,0,True
+reviews,review_id,1603,0,False
+mql,mql_id,0,0,True
+closed_deals,mql_id,0,0,True
+geolocation,geolocation_zip_code_prefix,999120,0,False
